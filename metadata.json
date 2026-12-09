@@ -1,0 +1,6 @@
+{
+  "name": "Jago Grahak Jago — SadaHaq",
+  "description": "Structured Indian Consumer Protection Act 2019 acts, rules, amendments, CCPA dark pattern guidelines, and sectoral regulator & ombudsman directory (IRDAI Insurance, RBI Banking, TRAI, RERA, FSSAI, DGCA, SEBI) at jagograhakjago.sadahaq.org.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
