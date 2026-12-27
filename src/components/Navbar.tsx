@@ -1,6 +1,6 @@
-import { BookOpen, Compass, Home, PhoneCall, Wrench } from 'lucide-react';
+import { BookOpen, Compass, Home, Newspaper, PhoneCall, Wrench } from 'lucide-react';
 
-export type ActiveTab = 'home' | 'cpa' | 'services' | 'toolkit' | 'helplines';
+export type ActiveTab = 'home' | 'cpa' | 'services' | 'toolkit' | 'helplines' | 'blog';
 
 interface NavbarProps {
   activeTab: ActiveTab;
@@ -13,6 +13,7 @@ const NAV_ITEMS: { id: ActiveTab; label: string; mobileLabel: string; icon: type
   { id: 'services', label: 'Services', mobileLabel: 'Services', icon: Compass },
   { id: 'toolkit', label: 'Toolkit', mobileLabel: 'Toolkit', icon: Wrench },
   { id: 'helplines', label: 'Helplines', mobileLabel: 'Help', icon: PhoneCall },
+  { id: 'blog', label: 'Blog', mobileLabel: 'Blog', icon: Newspaper },
 ];
 
 export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
@@ -30,7 +31,7 @@ export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
             Jago Grahak Jago
           </button>
 
-          {/* Zone 2: 5 concise single-line nav links */}
+          {/* Zone 2: 6 concise single-line nav links */}
           <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-7">
             {NAV_ITEMS.map((item) => {
               const isActive = activeTab === item.id;
@@ -75,7 +76,7 @@ export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
         aria-label="Mobile navigation"
         className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-zinc-200 pb-safe"
       >
-        <div className="grid grid-cols-5 h-15 items-center max-w-lg mx-auto px-1">
+        <div className="grid grid-cols-6 h-15 items-center max-w-lg mx-auto px-1">
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
             const isActive = activeTab === item.id;

@@ -5,6 +5,7 @@ import CpaArchive from './components/CpaArchive';
 import ServicesMenu from './components/ServicesMenu';
 import ConsumerToolkit from './components/ConsumerToolkit';
 import HelplinesDirectory from './components/HelplinesDirectory';
+import BlogPage from './components/BlogPage';
 
 const BOOKMARK_STORAGE_KEY = 'jgjsadahaq_saved_statutes_v1';
 
@@ -89,6 +90,8 @@ export default function App() {
         )}
 
         {activeTab === 'helplines' && <HelplinesDirectory />}
+
+        {activeTab === 'blog' && <BlogPage />}
       </main>
 
       {/* Clean Institutional Footer */}
